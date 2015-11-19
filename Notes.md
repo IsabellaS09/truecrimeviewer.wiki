@@ -1,7 +1,4 @@
-https://www.mapbox.com/mapbox.js/example/v1.0.0/marker-navigation-from-menu-list/
-http://www122.lunapic.com/editor/
-
-safety equipment repair order
+SERO: safety equipment repair order
 
 date (camera timestamp) > J
 date (background change) > T
@@ -35,3 +32,7 @@ arrest type: aircraft assisted / mounted arrest
 
 transition: static TV noise effect > low
 raw data view > low
+
+## Resources
+- [Open Leaflet marker from outside menu](https://www.mapbox.com/mapbox.js/example/v1.0.0/marker-navigation-from-menu-list/)
+- [LunaPic](http://www122.lunapic.com/editor/)

@@ -1,37 +1,29 @@
-SERO: safety equipment repair order
+T:
+- Use same default color everywhere (driver pink)
+- Set up template for cloning instead of making a new scene every time
+- Fix layout (scene and map: no overlay)
 
-date (camera timestamp) > J
-date (background change) > T
+J:
+- Update fetch.py, get events where we have sprites
+- Color sprites (driver, car)
 
-person: more sprites > T
+E:
+- Chat
+- Dialogue box
 
-person: race (color) > J
+Misc.:
+- Date (camera timestamp)
+- Date (background change: night, day)
+- More driver sprites
+- Vehicle tag: text box with make/model
+- Alcohol: add bottle sprite
+- Property damage: add fire
+- Work zone: add sign
+- Arrest type: aircraft, mount, etc.
 
-same default color everywhere (pink) > T *
-clone template > T *
-
-layout fix...
-
-update fetch > J
-
-----vehicle: add type station wagon?
-vehicle: color > J
-vehicle: make/model (comic sans) > low
-
-
-chat > E
-first line of chat: description > E
-
-
-alcohol: add bottle
-property damage: add fire
-work zone: add sign
-arrest type: aircraft assisted / mounted arrest
-
-
-
-transition: static TV noise effect > low
-raw data view > low
+## Glossary
+- SERO: safety equipment repair order
+- ESERO: electronic SERO
 
 ## Resources
 - [Open Leaflet marker from outside menu](https://www.mapbox.com/mapbox.js/example/v1.0.0/marker-navigation-from-menu-list/)
